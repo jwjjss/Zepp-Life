@@ -54,7 +54,7 @@
 
 ### 在线版
 
-- **在线版**：https://greymon226.github.io/Zepp-Life/
+- **在线版**：https://zepp-life.oliverbrown9359.workers.dev/
 
 
 
